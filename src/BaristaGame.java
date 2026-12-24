@@ -615,7 +615,7 @@ public class BaristaGame {
         boolean soldOut;     // took the rival's powder deal
 
         private static final String[] CAT = { " /\\_/\\ ", "( o.o )", " > ^ < " };
-        private static final String[] DUKE = { "  _===_ ", " (\u00ac_\u00ac)  ", "  /|$|\\ ", "   / \\  " };
+        private static final String[] DUKE = { "  _===_ ", " (-_-)  ", "  /|$|\\ ", "   / \\  " };
         private static final String[] CART = { " _________ ", "/_/_/_/_/_\\", " | TEA  o| ", " |_______| ", "  (O)  (O) " };
 
         private static void person(Canvas c, int x, int y, String face, String color) {
