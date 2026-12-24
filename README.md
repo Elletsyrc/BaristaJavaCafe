@@ -1,14 +1,28 @@
+<p align="center"><img src="docs/banner.svg" alt="Milk tea cups on a shop counter" width="100%"></p>
+
 # Barista Milk Tea Simulator - Deluxe Edition
 
 **By Crystelle Villanueva**
 
+<p>
+  <a href="#features"><img src="https://img.shields.io/badge/Features-FF5666?style=for-the-badge" alt="Features"></a>
+  <a href="#screenshots"><img src="https://img.shields.io/badge/Screenshots-495F41?style=for-the-badge" alt="Screenshots"></a>
+  <a href="#run"><img src="https://img.shields.io/badge/Run-00FDDC?style=for-the-badge" alt="Run"></a>
+  <a href="#documentation"><img src="https://img.shields.io/badge/Docs-FFCCC9?style=for-the-badge" alt="Docs"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License_MIT-2E5339?style=for-the-badge" alt="License MIT"></a>
+</p>
+
 A story-driven terminal game in Java. Run a milk tea shop for 7 days, raise $200 for rent, and deal with a rival who wants you gone.
 
+<img src="docs/divider.svg" alt="" width="100%">
+
 ## Features
-- Animated cutscenes, transitions and particle bursts in ASCII
-- Three story choices with three approaches each
-- Eight endings, from heartbreaking to joyful
-- Upgrades, achievements, leaderboard and saved profiles
+- 🎬 Animated cutscenes, transitions and particle bursts in ASCII
+- 🔀 Three story choices with three approaches each
+- 🎭 Eight endings, from heartbreaking to joyful
+- 🏆 Upgrades, achievements, leaderboard and saved profiles
+
+<img src="docs/divider.svg" alt="" width="100%">
 
 ## Screenshots
 Rendered from the game's own terminal output. Fonts and colors vary by terminal. Some show story spoilers.
@@ -58,9 +72,13 @@ Rendered from the game's own terminal output. Fonts and colors vary by terminal.
 ### Recipe book
 ![Recipe book](docs/screenshots/15-recipe-book.png)
 
+<img src="docs/divider.svg" alt="" width="100%">
+
 ## Requirements
 - JDK 8 or later
 - A terminal at least 80 columns wide and 28 rows tall, with ANSI color (or use `--plain`)
+
+<img src="docs/divider.svg" alt="" width="100%">
 
 ## Run
 From this folder:
@@ -72,10 +90,14 @@ Without color:
 
     java -cp out BaristaGame --plain
 
+<img src="docs/divider.svg" alt="" width="100%">
+
 ## Documentation
 - [How to play](docs/GAMEPLAY.md)
 - [Story and endings](docs/STORY.md) (spoilers)
 - [Code guide](docs/TECHNICAL.md)
+
+<img src="docs/divider.svg" alt="" width="100%">
 
 ## License
 MIT. Copyright (c) 2026 Crystelle Villanueva. See [LICENSE](LICENSE).
